@@ -25,7 +25,14 @@ To keep your repositories consistent, you can create a **"Template Header"** tha
 >  * [Link to relevant documentation or sub-module]
 >  * [Key technologies used: Rust, WASM, Python, etc.]
 > 
-
+#systems-architecture
+#metacomputing
+#complex-systems
+#bio-sovereignty
+#decentralized-infrastructure
+#wasm-ecosystem
+#planetary-health
+#agentic-frameworks
 
 ​The "What": "This repository serves as the documentation for the autonomous, bio-synchronized infrastructure I designed for my own living."
 ​The "Why": Connect the technical (code, hardware, protocols) to the human (sovereignty, nature-focused living, autonomy).
